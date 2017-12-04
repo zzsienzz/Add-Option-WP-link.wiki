@@ -1,3 +1,4 @@
+<?php
 //ADD Nofollow,title,confirm link (Script by Sien)
 add_action( 'after_wp_tiny_mce', function(){
 echo '<script>
@@ -39,3 +40,5 @@ echo '<script>
 	</script>';
 
 });
+
+?>
